@@ -3,15 +3,15 @@ layout: default
 title: "Aujourd'hui"
 ---
 {% raw %}
-# Veille mondiale — samedi 28 novembre 2026
+# Veille mondiale — dimanche 29 novembre 2026
 
-*14 articles résumés, 10 événements, sur les 24 dernières heures.*
+*12 articles résumés, 11 événements, sur les 24 dernières heures.*
 
 ## En bref
 
-- Les travailleurs des Postes du Paraíba au Brésil ont voté la grève et préparent une mobilisation nationale, accentuant l’instabilité politique.  
-- Le Banco de México a relevé sa prévision de croissance pour 2026 à 1,9 % malgré une faiblesse persistante de l’investissement liée aux incertitudes commerciales avec les États‑Unis.  
-- Au Royaume‑Uni, le ministre de la Défense a mobilisé 100 000 réservistes face à une menace russe perçue, tandis qu’une grève de 24 heures des conducteurs du métro de Londres perturbe les lignes principales.
+- Le rial iranien atteint un niveau record proche de trois millions de rials par dollar, signe d’une inflation galopante aggravée par les sanctions.  
+- En Israël, neuf suspects sont arrêtés après une attaque contre des travailleurs électriques palestiniens et israéliens en Cisjordanie, accentuant les tensions sécuritaires.  
+- Au Mexique, la présence de la CNTE à Oaxaca et les incertitudes politiques autour de la candidature de Lorenia Valles au Sonora renforcent l’instabilité locale et la dépréciation du peso.
 
 ## Zones d'agitation
 
@@ -19,43 +19,51 @@ Aucune situation de gravité 4 ou plus aujourd'hui.
 
 ## Secteurs sous pression
 
-- **Transport** : 7 événement(s) — France, Brésil, Royaume-Uni, Venezuela, Mexique
-- **Finance** : 3 événement(s) — Brésil, Mexique, France
-- **Industrie** : 2 événement(s) — Royaume-Uni, Mexique
-- **Agriculture** : 1 événement(s) — Mexique
+- **Transport** : 6 événement(s) — Mexique, Italie, Allemagne, Ukraine, Israël
+- **Finance** : 4 événement(s) — Mexique, Italie, Iran
+- **Tourisme** : 1 événement(s) — Mexique
+- **Construction** : 1 événement(s) — Italie
+- **Technologie** : 1 événement(s) — Chine
 
 ## Tourisme
 
-- **Araçatuba (Brésil)** – La mairie mise sur le Festival du Hamburger pour attirer les visiteurs, mais le climat de contestation nationale risque de limiter la fréquentation.  
-- **Mexique** – La hausse de la prévision de croissance économique pourrait soutenir le tourisme, mais les risques d’incertitude commerciale et de volatilité financière freinent les investissements dans les infrastructures touristiques.  
-- **Royaume‑Uni** – La grève du métro de Londres et la mobilisation de réservistes créent des perturbations de transport qui pourraient décourager les visiteurs internationaux.
+- **Iran** – Le taux de change record et l’inflation réduisent le pouvoir d’achat des visiteurs et découragent les investissements touristiques.  
+- **Israël / Cisjordanie** – L’arrestation de suspects après l’attaque contre des travailleurs électriques souligne une insécurité perçue, ce qui peut freiner l’afflux de touristes.  
+- **Mexique (Oaxaca)** – Le contrôle criminel de la CNTE entraîne des perturbations et des pertes financières, rendant la région moins attractive pour les voyageurs.  
+- **Italie (Senigallia)** – Des symptômes respiratoires chez les enfants liés à une forte concentration de substances chimiques dans la piscine du Molinello inquiètent les familles et menacent la fréquentation des établissements balnéaires.  
+- **Asie du Sud‑Est** – La suspension de la vente de matériel Nvidia ralentit la modernisation numérique, réduisant la visibilité en ligne des destinations et pouvant affecter les flux de visiteurs.
 
 ## Par région
 
-### Amérique du Sud
+### Moyen-Orient
 
-En Amérique du Sud, le Brésil connaît une escalade de tensions : les travailleurs des Postes du Paraíba ont voté la grève et préparent une mobilisation nationale, signe d’une instabilité politique qui pourrait perturber les services de communication et freiner les activités économiques. Cette même instabilité se reflète dans le secteur touristique, où la mairie d’Araçatuba mise sur le Festival du Hamburger pour attirer les visiteurs, mais le climat de contestation risque de limiter la fréquentation et les retombées financières attendues. Au Chili, des débats autour de Friedman, du Chili et de Pinochet alimentent également l’incertitude politique, sans précision supplémentaire, mais contribuent à un climat d’instabilité. Au Venezuela, la santé devient critique : des militaires en grève de faim en prison sont menacés de mort, ce qui accentue la crise humanitaire et renforce la perception d’un pays en difficulté, décourageant les investissements et le tourisme. L’ensemble de ces événements montre une aggravation des tensions politiques et sociales, avec des répercussions négatives sur l’économie régionale et le flux touristique.
+En Iran, le rial a atteint un niveau record proche de trois millions de rials par dollar, reflet d’une inflation galopante aggravée par les sanctions économiques, ce qui fragilise davantage le pouvoir d’achat et décourage les investissements étrangers, notamment dans le secteur touristique déjà en recul. En Israël, l’arrestation de neuf suspects suite à l’attaque contre des travailleurs électriques palestiniens et israéliens en Cisjordanie souligne une montée des tensions sécuritaires qui menace la stabilité politique et rend la région moins attractive pour les visiteurs. La détérioration du taux de change iranien et l’insécurité perçue en Israël risquent d’accentuer la contraction du tourisme, affectant les revenus locaux et les emplois liés à ce secteur.
+
+### Asie
+
+Dans le Sud‑Est asiatique, la décision de Nvidia d’interrompre la vente de son matériel affecte directement la Malaisie, Singapour, Thaïlande et Indonésie. Cette suspension, motivée par des tensions impliquant le gouvernement américain et la Côte d’Ivoire, risque d’accentuer les difficultés d’approvisionnement en technologies de pointe pour les entreprises locales, ralentissant ainsi la modernisation des secteurs industriels et numériques. La perte d’accès à ces produits pourrait freiner la compétitivité des économies concernées, réduire les investissements étrangers dans les chaînes de valeur technologiques et limiter les projets de transformation digitale. Le secteur du tourisme, qui dépend de l’infrastructure numérique pour la promotion et la réservation en ligne, pourrait également subir une baisse de visibilité et d’efficacité, impactant les flux de visiteurs dans la région.
 
 ### Amérique du Nord et centrale
 
-Le Banco de México a relevé sa prévision de croissance pour 2026, la portant à 1,9 % contre 1,5 % auparavant, tout en maintenant l’objectif de 2 % pour 2027. Cette hausse reflète une dynamique modérée du secteur privé, mais le rapport souligne une faiblesse persistante de l’investissement, alimentée par l’incertitude commerciale avec les États‑Unis et les révisions du T‑MEC. Les analystes du central bank pointent également plusieurs risques : tensions géopolitiques, volatilité des marchés financiers, ralentissement de la croissance américaine et phénomènes météorologiques extrêmes. Si la consommation intérieure continue de soutenir l’économie, la combinaison de ces facteurs pourrait freiner la reprise, affectant les recettes touristiques dépendantes d’un flux stable de visiteurs américains et la capacité du Mexique à attirer des investissements étrangers dans les infrastructures liées au tourisme.
+Le Mexique connaît une conjonction d’enjeux politiques et économiques qui risque d’alourdir les incertitudes. Dans l’État d’Oaxaca, la présence de la CNTE, organisation criminelle qui contrôle la ville, a entraîné des perturbations et des pertes financières, illustrant une instabilité locale qui se propage. Parallèlement, le parti Morena a désigné Lorenia Valles comme candidate unique à la gouvernance du Sonora, renforçant les tensions autour de la prochaine élection régionale. Sur le plan macroéconomique, Banxico a indiqué que la dépréciation du peso, bien que notable, aurait un impact limité sur l’inflation, mais la combinaison de l’insécurité et de la volatilité politique pourrait freiner les investissements et décourager les visiteurs. Le tourisme, notamment dans les zones affectées par la criminalité, risque de subir une baisse de fréquentation, tandis que les entreprises locales pourraient voir leurs coûts augmenter et leurs perspectives de croissance se restreindre.
 
 ### Europe
 
-En Europe, la tension politique s’accentue simultanément en France, en Serbie et au Royaume‑Uni. En France, les agents du Greta de Pau ont publiquement soutenu la grève en République des Pyrénées, tandis que le débat du Conseil européen sur le budget pluriannuel 2028‑34 risque d’être retardé par les élections présidentielles, ce qui pourrait freiner les investissements publics. En Serbie, l’arrestation du propriétaire médiatique Dragan J. Vucicevic, accusé d’incitation à la haine et de diffusion de fausses informations, alimente l’instabilité autour du gouvernement de Vucic. Au Royaume‑Uni, le ministre de la Défense Wes Streeting a mobilisé 100 000 réservistes face à une menace russe perçue, et une grève de 24 heures des conducteurs du métro de Londres perturbe les lignes principales, avec d’autres arrêts prévus jusqu’en février. Ces crises politiques et sociales risquent de freiner le tourisme et d’impacter la confiance des investisseurs, ralentissant la reprise économique régionale.
+En Europe, la tension politique se renforce simultanément en France et en Allemagne. En France, la suspension prolongée de l’usage des grenades assourdissantes, censée calmer les manifestations, suscite des doutes sur la capacité des forces de sécurité à contenir d’éventuels débordements, ce qui pourrait affecter la confiance des investisseurs et freiner l’afflux touristique dans les zones urbaines. En Allemagne, le syndicat Verdi a appelé à une grève chez Amazon à Hambourg, amplifiant les revendications sociales et risquant de perturber la chaîne logistique du géant du commerce en ligne, avec des répercussions potentielles sur le commerce de détail et le tourisme d’affaires. En Italie, la crise sanitaire à la piscine du Molinello à Senigallia, où des enfants présentent des symptômes respiratoires liés à une forte concentration de substances chimiques, alarme les parents et menace la fréquentation des établissements balnéaires, tandis que la conférence de Banca Generali Private à Turin, axée sur les perspectives de marché jusqu’en 2027, souligne les incertitudes économiques liées aux obligations, à l’intelligence artificielle et au secteur de la santé.
 
 ## Principales sources
 
-- [Les agents du Greta de Pau affichent leur soutien à la grève](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM1ljX1BreVJZejNwdkdkZUpGaTk0a084OFdJWWZhOTlvNVllTWVkTFFScXRXWkpleVFRWThaR2traEVSZEVybXVRcWRoeEFMQXdDTGFVWk1lSVRJS3RBSnZ3ZFZuTEduUW5kMjRxZl9WSXNGWWhPQUUwRjdGUk4wZndReVlXMlNaT2FrX080UXlnenIyejNYYjVLdDlXZ2xhQUpndHhQbmJWT1FyVzBYUjlsZXM3NlN6QXp5NkJTcFE1alNPMTFNOTM0emZhRURHc0dF?oc=5) — La République des Pyrénées
-- [Travailleurs des Postes au Paraïba ont approuvé un état de grève et préparent une mobilisation nationale](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdWFLWV92TGhnbEEyWk1LRG5aZmIyZU4tcWc4QVV4VWxDVW9XVVNROW5JX002TGdUTTh6VEh3eFIzdjYzVmxoWUd6UDJReFEzZ21BSU41UEFSOHBfMFQ0QmozTW5TQ2FiTWczY1ZmNjVqa2xNY29HRmVKNUNuMU1lNko0elh1dHpVYk5vaXgzZWRXNHRoVEhtYXJDQXg2eHZ6LXZHRjJoS3VJNVQ5QzVZSWpQQmdHS0hMSUt2S0FBSEpIaVRNaFJNQm5JeTFKUDJneFU3Zm8tNWx6MjNuM29vaDdOOHVIM2VnVldHaFdQY2h6UzVfQXc?oc=5) — Brasil de Fato
-- [Friedman, Chili et Pinochet](https://gda.com/detalle-de-la-noticia/?article=6241598) — gda.com
-- [Serbia : Pro - Vucic media owner Dragan J . Vucicevic arrested](https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbias-pro-vucic-media-machine-begun/a-80074650) — dw.com
-- [La menace russe fait peur, Londres alerte 100.000 réservistes : Tenet est prêt à la chiamée](https://gazzettadelsud.it/articoli/mondo/2026/11/26/la-minaccia-russa-fa-paura-londra-allerta-100-000-riservisti-tenetevi-pronti-alla-chiamata-95a62868-3250-4f2f-8da4-ba98342be8cf/) — gazzettadelsud.it
-- [Familiares dénoncent le risque de mort de militaires en grève de faim en prison en Venezuela](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVmIyZVduRVU2dlBVTXJ1YlRYV3FuVFQ3dXl0b25uSzdraDRnRDRRN18zLVA5OUhVSzJaZXpOWmQxSnNwZVZpNm85TzlMck9yV29uWU9ySmJlbkowOTlSbG9YVUQyMk5kY2JHNURMTWtWcGp1elBmVnZRVGozZ1ZJSEFYNnhpZi10VHFNdkJhV0ZSenl0Y3BDYkhWYmVKUEl3TkJNalctZHpXTzFiTk9XRDQ4MFNYOTduVEtnaGsyZE1mTnYyUkdENV9wbi16RUVtUnFEQ01JUC1xSVZFQi14YkxQQ3pnR0hYQnRNbzllLVRia1RMeG1JVm52cmJ2NnMxZFBNMnoyNlTSAZcCQVVfeXFMT0t1NFh0Qzg3T2FUSnVYU2tvaUdvUGJTZlNmWEtBWmV1b3BFV1JrNUNlS3Z2cVZaYWlaVHE0Zl84aWZJbUZXYWoxTEs4UmZ5ZmN1T3RQOG1qOHRFNlpSWmRxZUJ6UW4zbk1OdXNyQWJpcFlEaHA3Q2RiLWJUam9lRVZTbjhwVktvS2NRcmQ0RlF6bWZVdl9fVHg2QzBwWDhQSzBwQTBlRzFtY1RVcFI5dk5NMjF3Z29WeFpSY2IyVjBja0g0ZUZxX1lWbWloZi1ZNmhBeDBfbWY5TnNOcW54bXZPdkhkTWdNRVFZMUpBNFR6TklYZFZuM3RkN3JGWWdxZ1VuNXNhc25DdWlNQ2VLdmdtVUluNmY4?oc=5) — O GLOBO
-- [Banco de Mexico augmente son prévision de croissance économique de 2026 à 1,9%](https://www.notisistema.com/noticias/banxico-eleva-a-1-9-pronostico-de-crecimiento-para-mexico-en-2026/) — notisistema.com
-- [Turisme promeut pour la première fois le Festival du Hamburger d'Araçatuba](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMDBad0RsemJFX2ZDcUdScUdZYmVLelkwS1dZcDRkSHBHNkc4UDRpTnVGdkh0VXUxQV9aZ01QbzB1b2hDWmEwZWltN1BWdzhsMFNQUDZWdjVhbWFqeGN6SGplTWRjWkJyeXVHWnU4TFBodEN4ejQtTXhYclBDM3M5VUxHRFNiWlhDN1MxS216YWNzdWF1SDFkYmx1RlZtQTNBZGJHd1ozWC1CN2pMM1Y2eHgxMA?oc=5) — Prefeitura Municipal de Araçatuba
-- [Consiglio européen : débat sur le budget pluriannuel 2028-34](https://www.adnkronos.com/internazionale/esteri/vertice-consiglio-europeo-bilancio-pluriennale-previsioni_2vMKPrYphLxeeMbGNEaWTx) — adnkronos.com
-- [Huelga de conducteurs du métro de Londres débute](https://www.hoytamaulipas.net/notas/634120/Estalla-huelga-de-conductores-del-Metro-de-Londres.html) — hoytamaulipas.net
+- [De politique et choses pires](https://www.cuartopoder.mx/hoyescriben/columnas/de-politica-y-cosas-peores/599649/) — cuartopoder.mx
+- [Manifestations : la suspension de l’utilisation de grenades assourdissantes « étendue jusqu’à nouvel ordre](https://news.google.com/rss/articles/CBMihwJBVV95cUxOY0FpWERQWkhBMUdqb1pBN3VCRm4wenlWN0h0Y291c3FFNmI4em8xazFkM1Nxd1VfMkRkMFBJcDU4azlJbUF1cWpaSGZnd0ctT3FFM25GRHU1SS1KS2FOTDRPVXlCWGs1ZUxvSnFjbU9aajN4bmlQUzVBaHBfQXEzdkhnRTAwNUtQY3hYR054LWh6NXJqRXlaY1RSMHJKbjJ6MmZ2SXFYZTdDOUdWcEU0RWFLQUFTcXZrVDFDU01tUTctLWd1d2M4bHZmREV1SFY2T1p6QjBreVJwMTJDWmE1S2wxcGRpWDRCMWt2VUg1VEdjSGZ4S3k3VzhSTERKVElZYnZwMTdHNA?oc=5) — Le Parisien
+- [Banxico affirme que la dépréciation du peso aura un impact limité sur l'inflation](https://lajornadasanluis.com.mx/depreciacion-del-peso-tendra-impacto-limitado-en-la-inflacion-afirma-banxico/) — lajornadasanluis.com.mx
+- [Senigallia : enfants et enfants de parents en détresse dans la piscine du Molinello](https://www.corriereadriatico.it:443/ancona/senigallia_sostanza_chimica_bimbi_occhi_rossi_respiro_affannato_strana_nebbia_nella_piscina_molinello-9915116.html) — corriereadriatico.it
+- [Verdi appelle au grève chez Amazon à Hambourg](https://www.hessenschau.de/hessen-am-morgen/verdi-ruft-zum-streik-bei-amazon-auf---am-black-friday--hessen-am-morgen-die-nachrichten-im-ticker-vom-27112026,hessen-am-morgen-freitag-1062.html) — hessenschau.de
+- [Nvidia interrompt la vente de matériel dans le Sud-Est asiatique](https://www.ilmessaggero.it:443/economia/news/nvidia_blocca_la_vendita_di_chip_sudest_asiatico-9915256.html) — ilmessaggero.it
+- [Ukrainien affirme qu'il ne veut pas étendre la guerre avec la Russie à la Libye](https://unternehmen-heute.de/news.php?newsid=6719140) — unternehmen-heute.de
+- [Banca Generali Private, confrontation à Torino sur les perspectives des marchés jusqu'en 2027](https://www.ansa.it/piemonte/notizie/2026/11/26/banca-generali-private-confronto-a-torino-sulle-prospettive-dei-mercati-verso_29709b8d-64dd-4e96-b779-6c20eeb37f26.html) — ansa.it
+- [Morena présente Lorenia Valles comme candidate unique à la gouverneure du Sonora](https://www.expreso.com.mx/noticias/sonora/morena-presenta-a-lorenia-valles-como-precandidata/269109) — expreso.com.mx
+- [Le rial iranien atteint un niveau record proche de 3 millions de rials par dollar](https://news.google.com/rss/articles/CBMizAFBVV95cUxQRVExbGFpUkhOa2VyVml5LUJ0QVVvS2dmQ1R1cXFUUzQyZ3VHU0c1Z01JdHMtb3ZIWmlKVEEteWo1SWpjaHBBMi1wTXI1MjFyNnp4XzgxeVhRcUVsXzFMMzc1cFdDNFVFMEpRRElQU2NTcEQ0Vzc0bGxtM1p0QXROMTd1TTNMRFV6bXpVOXg1TjFGRV9rbUhNNzlkN2kyYmtkandCVmVIZ0FaLUp6U0YxenFWR0FSaGdNT2c2UGdIWlEtNkRzYnFOblFVY04?oc=5) — marketscreener.com
+- [9 suspects arrêtés après l'attaque sur des travailleurs électriques palestiniens et israéliens dans la Cis](https://news.google.com/rss/articles/CBMizAFBVV95cUxNaWFYbE8wdXE1WlFRRE1tRWNTdlAtOUJxNHYydFdBcDl5THRxSUFYLWs4eTAwaDNZdm95VXBPMlhuck1JUktieE1Gbmd1NnpkYkVaUk81OUhSdjdQT2RxRkNHNXB1YjdwSDRBekV4MmMycjBrWncybzVQUFpiaFBicmJuS0N6U3ZQUHFhZ0NBeG9kN21QYXNQN3hRYnNvaEd6eXpLRmJFdmU3MW1RVjNvS3JibHpNN2RWVGRqamFvMjdNLXdodENrcm8xUlQ?oc=5) — The Times of Israel
 
 {% endraw %}
-[📱 Application mobile]({{ site.baseurl }}/app/) · [Données du jour au format JSON (pour une IA)]({{ site.baseurl }}/donnees/2026-11-28.json) · [Archives]({{ site.baseurl }}/archives/)
+[📱 Application mobile]({{ site.baseurl }}/app/) · [Données du jour au format JSON (pour une IA)]({{ site.baseurl }}/donnees/2026-11-29.json) · [Archives]({{ site.baseurl }}/archives/)
