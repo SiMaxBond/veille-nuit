@@ -3,15 +3,15 @@ layout: default
 title: "Aujourd'hui"
 ---
 {% raw %}
-# Veille mondiale — dimanche 29 novembre 2026
+# Veille mondiale — lundi 30 novembre 2026
 
-*12 articles résumés, 11 événements, sur les 24 dernières heures.*
+*14 articles résumés, 12 événements, sur les 24 dernières heures.*
 
 ## En bref
 
-- Le rial iranien atteint un niveau record proche de trois millions de rials par dollar, signe d’une inflation galopante aggravée par les sanctions.  
-- En Israël, neuf suspects sont arrêtés après une attaque contre des travailleurs électriques palestiniens et israéliens en Cisjordanie, accentuant les tensions sécuritaires.  
-- Au Mexique, la présence de la CNTE à Oaxaca et les incertitudes politiques autour de la candidature de Lorenia Valles au Sonora renforcent l’instabilité locale et la dépréciation du peso.
+- L’Iran envisage une éventuelle « bombe sale » contre Washington, tandis que son rial s’effondre près de 3 millions de dollars sous le poids des sanctions.  
+- Au Soudan, un tir de drone a fait huit morts parmi des villageois se rendant au marché, aggravant la détérioration de la sécurité.  
+- Au Mexique, l’État de Sinaloa a lancé l’opération Centella et propose jusqu’à 200 000 pesos d’aide aux victimes de l’arrestation du chef criminel local.
 
 ## Zones d'agitation
 
@@ -19,51 +19,56 @@ Aucune situation de gravité 4 ou plus aujourd'hui.
 
 ## Secteurs sous pression
 
-- **Transport** : 6 événement(s) — Mexique, Italie, Allemagne, Ukraine, Israël
-- **Finance** : 4 événement(s) — Mexique, Italie, Iran
-- **Tourisme** : 1 événement(s) — Mexique
+- **Transport** : 9 événement(s) — Iran, Mexique, Soudan, Russie, Irak, Italie
+- **Finance** : 2 événement(s) — Mexique, Iran
+- **Agriculture** : 1 événement(s) — Italie
 - **Construction** : 1 événement(s) — Italie
-- **Technologie** : 1 événement(s) — Chine
+- **Technologie** : 1 événement(s) — Italie
+- **Énergie** : 1 événement(s) — Arabie saoudite
 
 ## Tourisme
 
-- **Iran** – Le taux de change record et l’inflation réduisent le pouvoir d’achat des visiteurs et découragent les investissements touristiques.  
-- **Israël / Cisjordanie** – L’arrestation de suspects après l’attaque contre des travailleurs électriques souligne une insécurité perçue, ce qui peut freiner l’afflux de touristes.  
-- **Mexique (Oaxaca)** – Le contrôle criminel de la CNTE entraîne des perturbations et des pertes financières, rendant la région moins attractive pour les voyageurs.  
-- **Italie (Senigallia)** – Des symptômes respiratoires chez les enfants liés à une forte concentration de substances chimiques dans la piscine du Molinello inquiètent les familles et menacent la fréquentation des établissements balnéaires.  
-- **Asie du Sud‑Est** – La suspension de la vente de matériel Nvidia ralentit la modernisation numérique, réduisant la visibilité en ligne des destinations et pouvant affecter les flux de visiteurs.
+- **Venezuela** – La nouvelle coopération technologique avec le Japon sur la sismologie pourrait renforcer la résilience des infrastructures de transport, mais l’instabilité politique continue de freiner la reprise du tourisme.  
+- **Soudan** – L’attaque de drone contre des civils crée un climat d’insécurité qui décourage les visiteurs et réduit les flux touristiques vers les zones rurales.  
+- **Sinaloa (Mexique)** – Malgré le dispositif d’aide aux victimes, la persistance de la violence et des tensions sécuritaires risque de diminuer l’attractivité de la région pour les touristes.  
+- **Italie (Sud)** – La crise de l’huile d’olive en Pouilles, avec la chute des prix et les problèmes de traçabilité, menace la réputation gastronomique du sud, un facteur clé du tourisme culinaire.
 
 ## Par région
 
+### Amérique du Sud
+
+En Amérique du Sud, la situation reste tendue au Venezuela, où l’instabilité politique persiste malgré un nouveau partenariat technologique avec le Japon. Les deux pays, épaulés par le ministre bolivien des Transports, Francisco Garcés, ont convenu d’échanger des normes d’urgence et des compétences en maintenance d’infrastructures sismiques, suite aux séismes de juin qui ont fait de lourdes pertes humaines et matérielles. Cette coopération, bien que prometteuse pour renforcer la résilience des réseaux de transport, ne suffit pas à apaiser les inquiétudes politiques internes, qui continuent de freiner les investissements étrangers. Le climat d’incertitude pèse sur l’économie vénézuélienne, ralentissant la reprise du secteur touristique déjà fragilisé par les secousses et les restrictions de voyage imposées par la crise.
+
+### Afrique
+
+Dans le Soudan, un tir de drone a fait huit morts parmi des villageois se dirigeant vers le marché, soulignant la détérioration de la sécurité dans le pays. Cette attaque, qui a visé des civils en quête de nourriture et de biens de première nécessité, accentue le climat d’insécurité qui freine déjà les activités économiques locales. La peur générée par de tels incidents décourage les commerçants et les acheteurs de se rendre sur les places de marché, réduisant les échanges commerciaux et les revenus des petites entreprises. Le secteur du tourisme, déjà fragile, subit également un revers, les visiteurs potentiels évitant les zones où la violence est palpable, ce qui entraîne une baisse des arrivées et des recettes liées au tourisme.
+
 ### Moyen-Orient
 
-En Iran, le rial a atteint un niveau record proche de trois millions de rials par dollar, reflet d’une inflation galopante aggravée par les sanctions économiques, ce qui fragilise davantage le pouvoir d’achat et décourage les investissements étrangers, notamment dans le secteur touristique déjà en recul. En Israël, l’arrestation de neuf suspects suite à l’attaque contre des travailleurs électriques palestiniens et israéliens en Cisjordanie souligne une montée des tensions sécuritaires qui menace la stabilité politique et rend la région moins attractive pour les visiteurs. La détérioration du taux de change iranien et l’insécurité perçue en Israël risquent d’accentuer la contraction du tourisme, affectant les revenus locaux et les emplois liés à ce secteur.
-
-### Asie
-
-Dans le Sud‑Est asiatique, la décision de Nvidia d’interrompre la vente de son matériel affecte directement la Malaisie, Singapour, Thaïlande et Indonésie. Cette suspension, motivée par des tensions impliquant le gouvernement américain et la Côte d’Ivoire, risque d’accentuer les difficultés d’approvisionnement en technologies de pointe pour les entreprises locales, ralentissant ainsi la modernisation des secteurs industriels et numériques. La perte d’accès à ces produits pourrait freiner la compétitivité des économies concernées, réduire les investissements étrangers dans les chaînes de valeur technologiques et limiter les projets de transformation digitale. Le secteur du tourisme, qui dépend de l’infrastructure numérique pour la promotion et la réservation en ligne, pourrait également subir une baisse de visibilité et d’efficacité, impactant les flux de visiteurs dans la région.
+Dans le Moyen‑Orient, la tension s’accentue : à Téhéran, l’idée d’une « bombe sale » contre Washington montre que l’Iran, malgré les assassinats de ses dirigeants, reste déterminé, tandis que son rial s’effondre, frôlant 3 millions de dollars sous le poids des sanctions et de la blockade maritime, ce qui menace la stabilité économique du pays et décourage les visiteurs. Au Liban, le ministre italien Luigi Raggi a averti le Hezbollah que la patience libanaise était à bout, reflétant une crise sécuritaire qui freine déjà le tourisme. En Irak, l’ONU a condamné une attaque par drone au Koweït qui a coûté la vie à deux Italiens, aggravant l’instabilité politique. Les Houthis, après l’attaque des Émirats sur le port yéménite de Ras Isa, menacent de frapper les ports saoudiens du détroit de la mer Rouge, alors que l’Arabie saoudite intercepte des missiles, augmentant les risques pour le commerce maritime et le flux touristique dans la région.
 
 ### Amérique du Nord et centrale
 
-Le Mexique connaît une conjonction d’enjeux politiques et économiques qui risque d’alourdir les incertitudes. Dans l’État d’Oaxaca, la présence de la CNTE, organisation criminelle qui contrôle la ville, a entraîné des perturbations et des pertes financières, illustrant une instabilité locale qui se propage. Parallèlement, le parti Morena a désigné Lorenia Valles comme candidate unique à la gouvernance du Sonora, renforçant les tensions autour de la prochaine élection régionale. Sur le plan macroéconomique, Banxico a indiqué que la dépréciation du peso, bien que notable, aurait un impact limité sur l’inflation, mais la combinaison de l’insécurité et de la volatilité politique pourrait freiner les investissements et décourager les visiteurs. Le tourisme, notamment dans les zones affectées par la criminalité, risque de subir une baisse de fréquentation, tandis que les entreprises locales pourraient voir leurs coûts augmenter et leurs perspectives de croissance se restreindre.
+Le Mexique connaît une escalade de l’instabilité politique dans l’État de Sinaloa, où l’arrestation du chef de la criminalité locale, Fausto « N » (El Chapo Isidro), a déclenché l’opération Centella. Face aux dommages subis par les habitants et les entreprises, le gouvernement de Sinaloa a mis en place un dispositif d’aide allant jusqu’à 200 000 pesos, notamment pour les réparations de véhicules assurés. Cette mesure vise à atténuer les pertes économiques immédiates, mais la persistance de la violence et des tensions sécuritaires risque de freiner les investissements et de décourager les visiteurs, affectant ainsi le secteur touristique qui dépend fortement de la perception de sécurité. La combinaison d’une aide ponctuelle et d’une incertitude politique accrue laisse présager une contraction de l’activité économique locale dans les semaines à venir.
 
 ### Europe
 
-En Europe, la tension politique se renforce simultanément en France et en Allemagne. En France, la suspension prolongée de l’usage des grenades assourdissantes, censée calmer les manifestations, suscite des doutes sur la capacité des forces de sécurité à contenir d’éventuels débordements, ce qui pourrait affecter la confiance des investisseurs et freiner l’afflux touristique dans les zones urbaines. En Allemagne, le syndicat Verdi a appelé à une grève chez Amazon à Hambourg, amplifiant les revendications sociales et risquant de perturber la chaîne logistique du géant du commerce en ligne, avec des répercussions potentielles sur le commerce de détail et le tourisme d’affaires. En Italie, la crise sanitaire à la piscine du Molinello à Senigallia, où des enfants présentent des symptômes respiratoires liés à une forte concentration de substances chimiques, alarme les parents et menace la fréquentation des établissements balnéaires, tandis que la conférence de Banca Generali Private à Turin, axée sur les perspectives de marché jusqu’en 2027, souligne les incertitudes économiques liées aux obligations, à l’intelligence artificielle et au secteur de la santé.
+En Europe, la tension militaire s’est intensifiée avec la frappe d’un drone ukrainien sur la base russe Rubicon, implantée dans le territoire occupé de Berdiansk, qui a fait plus de trente morts, accentuant le climat d’insécurité dans la région et risquant de perturber les flux logistiques transfrontaliers. Parallèlement, l’Italie voit son secteur agro‑alimentaire du sud menacé : la crise de l’huile d’olive, aggravée depuis février par la chute des prix et la hausse des coûts de production, pousse le président de la Confédération nationale, Tommaso Battista, à appeler à une valorisation locale du produit pugliese et à l’instauration de systèmes de traçabilité pour contrer les contrefaçons. Cette double dynamique, entre conflit armé et difficultés économiques agricoles, risque de freiner le tourisme, d’autant plus que la réputation des destinations italiennes repose en partie sur leurs spécialités culinaires, dont l’huile d’olive, dont la perception pourrait être ternie par la crise actuelle.
 
 ## Principales sources
 
-- [De politique et choses pires](https://www.cuartopoder.mx/hoyescriben/columnas/de-politica-y-cosas-peores/599649/) — cuartopoder.mx
-- [Manifestations : la suspension de l’utilisation de grenades assourdissantes « étendue jusqu’à nouvel ordre](https://news.google.com/rss/articles/CBMihwJBVV95cUxOY0FpWERQWkhBMUdqb1pBN3VCRm4wenlWN0h0Y291c3FFNmI4em8xazFkM1Nxd1VfMkRkMFBJcDU4azlJbUF1cWpaSGZnd0ctT3FFM25GRHU1SS1KS2FOTDRPVXlCWGs1ZUxvSnFjbU9aajN4bmlQUzVBaHBfQXEzdkhnRTAwNUtQY3hYR054LWh6NXJqRXlaY1RSMHJKbjJ6MmZ2SXFYZTdDOUdWcEU0RWFLQUFTcXZrVDFDU01tUTctLWd1d2M4bHZmREV1SFY2T1p6QjBreVJwMTJDWmE1S2wxcGRpWDRCMWt2VUg1VEdjSGZ4S3k3VzhSTERKVElZYnZwMTdHNA?oc=5) — Le Parisien
-- [Banxico affirme que la dépréciation du peso aura un impact limité sur l'inflation](https://lajornadasanluis.com.mx/depreciacion-del-peso-tendra-impacto-limitado-en-la-inflacion-afirma-banxico/) — lajornadasanluis.com.mx
-- [Senigallia : enfants et enfants de parents en détresse dans la piscine du Molinello](https://www.corriereadriatico.it:443/ancona/senigallia_sostanza_chimica_bimbi_occhi_rossi_respiro_affannato_strana_nebbia_nella_piscina_molinello-9915116.html) — corriereadriatico.it
-- [Verdi appelle au grève chez Amazon à Hambourg](https://www.hessenschau.de/hessen-am-morgen/verdi-ruft-zum-streik-bei-amazon-auf---am-black-friday--hessen-am-morgen-die-nachrichten-im-ticker-vom-27112026,hessen-am-morgen-freitag-1062.html) — hessenschau.de
-- [Nvidia interrompt la vente de matériel dans le Sud-Est asiatique](https://www.ilmessaggero.it:443/economia/news/nvidia_blocca_la_vendita_di_chip_sudest_asiatico-9915256.html) — ilmessaggero.it
-- [Ukrainien affirme qu'il ne veut pas étendre la guerre avec la Russie à la Libye](https://unternehmen-heute.de/news.php?newsid=6719140) — unternehmen-heute.de
-- [Banca Generali Private, confrontation à Torino sur les perspectives des marchés jusqu'en 2027](https://www.ansa.it/piemonte/notizie/2026/11/26/banca-generali-private-confronto-a-torino-sulle-prospettive-dei-mercati-verso_29709b8d-64dd-4e96-b779-6c20eeb37f26.html) — ansa.it
-- [Morena présente Lorenia Valles comme candidate unique à la gouverneure du Sonora](https://www.expreso.com.mx/noticias/sonora/morena-presenta-a-lorenia-valles-como-precandidata/269109) — expreso.com.mx
-- [Le rial iranien atteint un niveau record proche de 3 millions de rials par dollar](https://news.google.com/rss/articles/CBMizAFBVV95cUxQRVExbGFpUkhOa2VyVml5LUJ0QVVvS2dmQ1R1cXFUUzQyZ3VHU0c1Z01JdHMtb3ZIWmlKVEEteWo1SWpjaHBBMi1wTXI1MjFyNnp4XzgxeVhRcUVsXzFMMzc1cFdDNFVFMEpRRElQU2NTcEQ0Vzc0bGxtM1p0QXROMTd1TTNMRFV6bXpVOXg1TjFGRV9rbUhNNzlkN2kyYmtkandCVmVIZ0FaLUp6U0YxenFWR0FSaGdNT2c2UGdIWlEtNkRzYnFOblFVY04?oc=5) — marketscreener.com
-- [9 suspects arrêtés après l'attaque sur des travailleurs électriques palestiniens et israéliens dans la Cis](https://news.google.com/rss/articles/CBMizAFBVV95cUxNaWFYbE8wdXE1WlFRRE1tRWNTdlAtOUJxNHYydFdBcDl5THRxSUFYLWs4eTAwaDNZdm95VXBPMlhuck1JUktieE1Gbmd1NnpkYkVaUk81OUhSdjdQT2RxRkNHNXB1YjdwSDRBekV4MmMycjBrWncybzVQUFpiaFBicmJuS0N6U3ZQUHFhZ0NBeG9kN21QYXNQN3hRYnNvaEd6eXpLRmJFdmU3MW1RVjNvS3JibHpNN2RWVGRqamFvMjdNLXdodENrcm8xUlQ?oc=5) — The Times of Israel
+- [Iran Ponderant une ‘Bombe Sale’ contre Washington : l'Iran reste déterminé malgré les assassinats de ses dirigeants, mettant en lumière l'erreur de calcul de Trump après avoir prédit la capitulation](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zM2dZZ3RlNFhXTkQ2dDFCTmxRdDdzVzlTWm9aRzFOSzJwR3FyQnp3SWp4N2t4M3M3cHE5dElqazFYTlFTaE9qSGVVWEtCMGt4dXdrUHpLdw?oc=5) — https://economy.ac/
+- [Sinaloa fournira des aides jusqu'à 200 000 pesos aux victimes de l'opération Centella](https://www.elfinanciero.com.mx/nacional/2026/11/27/sinaloa-dara-apoyos-de-hasta-200-mil-pesos-a-afectados-por-operativo-contra-chapo-isidro/) — elfinanciero.com.mx
+- [Tirs de drone tuent huit villageois en route pour le marché au Soudan](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XR2NvWVZuOVdKbUdyRnZqUU15UXBYNXp3Ulpta190YUF2NzZGQ1cwbmNqV2ljSEcwT0lTMEZQOE42VUZNZ2VxbnljTmNEenZQLWI1QkFHR0o?oc=5) — TRT World
+- [Frappée par un drone ukrainien, la base russe Rubicon en territoire occupé de Berdiansk a perdu plus de 30 personnes](https://news.google.com/rss/articles/CBMiS0FVX3lxTE85MEpGN3ZNY0N0VEhxcTlydkRUMUpsVF9JMWxDazNDOENkZWhESFZxNDFZakdmNWxSUGEzX0FZSmp3d1lfVnRtMmxaTQ?oc=5) — Kyiv Post
+- [Raggi alerte Hezbollah sur l'épuisement de la patience libanaise](https://www.middle-east-online.com/en/raggi-warns-hezbollah-lebanon%E2%80%99s-patience-wearing-thin) — middle-east-online.com
+- [Houthis préviennent des frappes sur les ports saoudiens du Red Sea après qu'Abu Dhabi a attaqué le port de Ras Isa en Yémen](http://www.iraqsun.com/news/279472817/houthis-warn-of-strikes-on-saudi-red-sea-ports-after-riyadh-attacked-yemen-ras-isa-port) — iraqsun.com
+- [Focus su grano e vino : «Basta vendere les olives et l'effrit et valoriser le produit pugliese»](https://www.lagazzettadelmezzogiorno.it/news/puglia/2229994/focus-su-grano-e-vino-basta-vendere-le-olive-e-lo-sfuso-al-nord-bisogna-valorizzare-il-prodotto-pugliese.html) — lagazzettadelmezzogiorno.it
+- [Gaza dans les stades européens : UEFA sous pression](https://www.ilfattoquotidiano.it/2026/11/29/gaza-stadi-europei-uefa-regolamenti-notizie/8586618/) — ilfattoquotidiano.it
+- [Arabie Saoudite intercepte des missiles alors que les Houthis démentent des attaques sur l'aéroport de Riad et sur des sites énergétiques](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWF9HMVdhVXEtVHZncVluc1paYWo2SXludUFfa0FNQkJObjRwNjlKQTZCMTYtdkM1UUpDM1BNdE5EazhETENvMENBbHRhSmFJRUJIcjVlcmVoMF8wdW5XQWtlQnJDbHdNbEVIeHo1ODJmVDdWNzBsbktqOXZyRFBxWXhNMDctamozU3RuNGhSVGpHRUVXNFJYaWMyRXVrdTdIMUQ1UTUyWkp3NnVmNFZrMU9uMy1rVjkwTDJOVXc5bkU0QWlfRzQ2ZzIzZTNCZDNZ?oc=5) — The Straits Times
+- [Venezuela et Japon entament une coopération technologique sur la sismologie](https://radiomundial.com.ve/venezuela-japon-cooperacion-tecnologia-sismica-tokio/) — radiomundial.com.ve
+- [Le rial iranien approche de 3 millions de dollars par unité](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UaFJiYnBSMnVaZnR0WTRDUll2eGNHS1hUaE1EYjJFVUdtRnBqQkx4SmllQ0c0Ulp3eEdSNG84U3huMEpUdDZsMjlMTDhCQmxEVHFELTd2T3ZFdnBaRlNMUV9vbktVMG56RTcxai1KTHdwQU03ZUE?oc=5) — BigGo Finance
+- [UN chef condamne l'attaque par drone au Koweit tuant deux Italiens](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaFhjSnVLWU44em83V29rZ0tWWkZESy1wcl9QR2M2RFlkek1FaTJRYjlIcFYtUnNWbVkxX3hUY2UxaDlFOWUxd216b0N2aXcyemN4U2V2NXVGb3Q4UktPNlpBcW1YY29kaXAwb09FVm0xSkM2b0NMVFNlaHN5SndwVmlSdlpNTm56djc1UHBOWnlXcnFWd20xLWJpLTl2NUo2clNDdnJ5dkpxOGNJXzlUNkJn?oc=5) — ANI News
 
 {% endraw %}
-[📱 Application mobile]({{ site.baseurl }}/app/) · [Données du jour au format JSON (pour une IA)]({{ site.baseurl }}/donnees/2026-11-29.json) · [Archives]({{ site.baseurl }}/archives/)
+[📱 Application mobile]({{ site.baseurl }}/app/) · [Données du jour au format JSON (pour une IA)]({{ site.baseurl }}/donnees/2026-11-30.json) · [Archives]({{ site.baseurl }}/archives/)
